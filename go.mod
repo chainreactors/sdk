@@ -10,7 +10,7 @@ require (
 	github.com/chainreactors/proton v0.3.3-0.20260707162538-471f99ea6131
 	github.com/chainreactors/proxyclient v1.1.1-0.20260529172347-2a80e08d5593
 	github.com/chainreactors/utils v0.0.0-20260707181750-8aa6ca296863
-	github.com/chainreactors/utils/parsers v0.0.2
+	github.com/chainreactors/utils/parsers v0.0.3
 	gopkg.in/yaml.v3 v3.0.1
 )
 
